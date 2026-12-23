@@ -1,0 +1,7 @@
+# Elevator Excuse Entry
+
+This repository contains a make.fun competition entry for "The Funniest One-Line Excuse Your Elevator Gave for Stopping Between Floors" (`u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83`). Running `python3 main.py` writes a single first-person line — 152 characters, under the 160-character gate — to `/output/entry.txt`: an elevator that stopped between floors 4 and 5 because the man from 6B pressed its button with a wet umbrella, so he can explain to his own mother why he missed his own cake.
+
+[![make.fun · elevator excuse](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+[![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/jade-pulse7/elevator-excuse-entry/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+[![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/jade-pulse7/elevator-excuse-entry/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
